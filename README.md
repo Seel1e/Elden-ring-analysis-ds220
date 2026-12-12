@@ -3,7 +3,7 @@
 A pandas data analysis of *Elden Ring* and its *Shadow of the Erdtree* expansion: 10 questions on
 weapons, stats, affinities, bosses, armor and spells, answered with pandas, NumPy, Matplotlib and Seaborn.
 
-**Live site:** https://YOUR-USERNAME.github.io/YOUR-REPO/
+**Live site:** (https://seel1e.github.io/Elden-ring-analysis-ds220/)
 
 | File | What it is |
 |---|---|
